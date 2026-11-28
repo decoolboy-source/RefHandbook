@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sổ tay hệ thống lạnh</title>
+<meta name="description" content="Sổ tay kiến thức hệ thống lạnh dùng chung: nhiệt thải và cỡ dàn ngưng, áp suất ngưng cao, nước dàn ngưng, NH3 lượng nạp thấp, trao đổi nhiệt tấm — chạy offline">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#171b20" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="nasa-ui.css?v=1">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+
+<header class="ui-topbar">
+  <div class="ui-topbar-inner">
+    <a class="ui-brand" href="./" id="homeBrand">
+      <span class="ui-app-icon"><img src="icon-192.png" alt="" width="40" height="40"></span>
+      <span class="ui-brand-text">
+        <span class="ui-brand-title" data-i18n="appTitle">Sổ tay hệ thống lạnh</span>
+        <span class="ui-brand-sub" data-i18n="tagline">Kiến thức dùng chung cho mọi hãng thiết bị</span>
+      </span>
+    </a>
+    <div class="ui-topbar-actions">
+      <button id="installBtn" class="ui-btn ui-btn-sm" type="button" hidden><i data-icon="download"></i><span data-i18n="install">Cài đặt app</span></button>
+      <button id="langBtn" class="ui-btn ui-btn-sm ui-btn-ghost" type="button" aria-label="Switch language"><i data-icon="languages"></i><span id="langLabel" class="ui-mono">EN</span></button>
+    </div>
+  </div>
+</header>
+
+<main class="ui-main">
+  <!-- Sổ tay (engine: handbook.js, nội dung: handbook-data.js) -->
+  <div id="hbView">
+    <div class="ui-page-head">
+      <div class="ui-page-head-text">
+        <h1 class="ui-title" data-i18n="appTitle">Sổ tay hệ thống lạnh</h1>
+        <p class="ui-subtitle" data-i18n="hbSub">Nhiệt thải và cỡ dàn ngưng, áp suất ngưng cao, nước dàn ngưng, NH3 lượng nạp thấp, trao đổi nhiệt tấm — tóm tắt từ tài liệu các hãng. Sổ tay riêng từng thiết bị nằm trong app tra cứu của hãng đó.</p>
+      </div>
+    </div>
+    <div class="hb-toolbar">
+      <label class="hb-search"><i data-icon="search"></i><input type="search" id="hbSearch" class="ui-input" data-i18n-ph="hbSearchPh" placeholder="Tìm: xả đáy, khí không ngưng, bầu ướt…" autocomplete="off"></label>
+      <div class="hb-filters" id="hbFilters" role="group"></div>
+      <span class="ui-count-text ui-small" id="hbCount"></span>
+    </div>
+    <div class="ui-stack hb-cards" id="hbCards"></div>
+  </div>
+</main>
+<footer class="ui-foot">
+  <p class="ui-small" style="font-family:var(--ui-sans);max-width:720px;margin:0 auto 6px;padding:0 16px" data-i18n="footer">Tóm tắt từ tài liệu kỹ thuật của các hãng · Chỉ để tham khảo, đối chiếu tài liệu gốc và catalogue thiết bị trước khi áp dụng.</p>
+  <span>build <span id="buildVersion">—</span></span>
+</footer>
+<script src="icons.js"></script>
+<script src="handbook-data.js"></script>
+<script src="handbook.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
