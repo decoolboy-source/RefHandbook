@@ -58,3 +58,10 @@ Repo GitHub `decoolboy-source/RefHandbook`, GitHub Pages từ nhánh `main` (th�
 - Service worker đăng ký tương đối, cache tên `RefHandbook-v<số>`; chỉ xoá cache có tiền tố này.
 - Khoá localStorage có tiền tố `RefHandbook:` (`lang`, `hbThr`, `hbCoc`, `hbChecks`).
 - Cập nhật bản mới: tăng `CACHE_NAME` trong `sw.js` và `BUILD_VERSION` trong `app.js`, push lên `main`.
+
+## Lịch sử phiên bản
+
+### 2026-12-09.1 — giao diện chung nasa-ui v2
+
+Màu chủ đạo xanh chung cho mọi công cụ (màu nhóm sổ tay chỉ còn ở ô icon), font Be Vietnam Pro tự host, chữ không nhỏ hơn 13px, thanh tab trên PC, menu ⋯ (Giao diện theo máy/sáng/tối, Cài đặt app, Các công cụ khác). Lựa chọn sáng/tối lưu ở khóa chung `nasa-ui:theme`.
+

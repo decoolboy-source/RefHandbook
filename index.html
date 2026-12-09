@@ -10,8 +10,9 @@
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
-<link rel="stylesheet" href="nasa-ui.css?v=1">
-<link rel="stylesheet" href="style.css?v=1">
+<link rel="stylesheet" href="nasa-ui.css?v=2">
+<link rel="stylesheet" href="style.css?v=2">
+<script src="nasa-ui.js?v=2"></script>
 </head>
 <body>
 
@@ -25,9 +26,18 @@
       </span>
     </a>
     <div class="ui-topbar-actions">
-      <button id="installBtn" class="ui-btn ui-btn-sm" type="button" hidden><i data-icon="download"></i><span data-i18n="install">Cài đặt app</span></button>
       <button id="langBtn" class="ui-btn ui-btn-sm ui-btn-ghost" type="button" aria-label="Switch language"><i data-icon="languages"></i><span id="langLabel" class="ui-mono">EN</span></button>
+      <button id="menuBtn" class="ui-btn ui-btn-sm ui-btn-ghost ui-btn-icon" type="button" popovertarget="uiMenu" aria-label="Menu"><i data-icon="ellipsis-vertical"></i></button>
     </div>
+  </div>
+  <div id="uiMenu" class="ui-menu" popover>
+    <div class="ui-menu-label" data-ui-t="menuTheme">Giao diện</div>
+    <button type="button" class="ui-menu-item" data-theme-set="auto"><i data-icon="monitor"></i><span data-ui-t="themeAuto">Theo máy</span><i data-icon="check" class="ui-menu-check"></i></button>
+    <button type="button" class="ui-menu-item" data-theme-set="light"><i data-icon="sun"></i><span data-ui-t="themeLight">Sáng</span><i data-icon="check" class="ui-menu-check"></i></button>
+    <button type="button" class="ui-menu-item" data-theme-set="dark"><i data-icon="moon"></i><span data-ui-t="themeDark">Tối</span><i data-icon="check" class="ui-menu-check"></i></button>
+    <div class="ui-menu-sep"></div>
+    <button id="installBtn" class="ui-menu-item" type="button" hidden><i data-icon="download"></i><span data-i18n="install">Cài đặt app</span></button>
+    <a class="ui-menu-item" href="/cong-cu/"><i data-icon="external-link"></i><span data-ui-t="menuTools">Các công cụ khác</span></a>
   </div>
 </header>
 

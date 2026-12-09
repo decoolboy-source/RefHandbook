@@ -1,6 +1,6 @@
 /* app.js — Khung app RefHandbook: song ngữ, cài đặt PWA, liên kết #id tới từng thẻ.
    Nội dung và máy tính nằm ở handbook-data.js + handbook.js (engine dùng chung với các app chọn thiết bị). */
-const BUILD_VERSION = "2026-11-28.1";
+const BUILD_VERSION = "2026-12-09.1";
 const APP = "RefHandbook";
 
 // Giỏ chọn của các app máy nén cùng origin — máy tính nhiệt thải đọc được để lấy Q₀, công suất, nhiệt dầu.
