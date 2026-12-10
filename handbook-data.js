@@ -4,7 +4,7 @@
    Quy ước:
    - Chữ song ngữ viết dạng mảng [vi, en]; chuỗi thường (số, mã model) giữ nguyên ở cả hai ngôn ngữ.
    - Mỗi thẻ: { id, group, icon, title, src, blocks }. id dùng làm liên kết: /RefHandbook/#<id>.
-       group: khoá trong HB_GROUPS. src: tên tài liệu nguồn (chỉ ghi tên, không kèm file).
+       group: khóa trong HB_GROUPS. src: tên tài liệu nguồn (chỉ ghi tên, không kèm file).
    - Khối (blocks): p, list, table, alert, checklist (xem handbook.js) và:
        { type: "thr" }     máy tính nhiệt thải ra dàn ngưng (HB_THR, đọc giỏ của các app máy nén)
        { type: "coc" }     máy tính chu kỳ cô đặc / xả đáy nước dàn ngưng (HB_COC)
@@ -81,13 +81,13 @@ const HB_CARDS = [
         rows: [
           [["Khí không ngưng (không khí) trong hệ", "Non-condensable gas (air) in the system"],
            ["Áp suất đo cao hơn áp suất bão hòa ứng với nhiệt độ dịch ra khỏi dàn (bảng NH3 bên dưới). Hay gặp sau khi sửa chữa, nạp dầu, hoặc hệ có phần chạy chân không.", "Measured pressure is above the saturation pressure at the liquid outlet temperature (NH3 table below). Common after repairs, oil charging or parts of the plant running in vacuum."],
-           ["Xả khí ở điểm cao đầu ra dàn / bình cao áp, tốt nhất bằng bộ xả khí tự động. Khí lẫn còn làm dầu bị oxy hoá.", "Purge at the condenser outlet high points / receiver, preferably with an auto-purger. Air also oxidises the oil."]],
+           ["Xả khí ở điểm cao đầu ra dàn / bình cao áp, tốt nhất bằng bộ xả khí tự động. Khí lẫn còn làm dầu bị oxy hóa.", "Purge at the condenser outlet high points / receiver, preferably with an auto-purger. Air also oxidises the oil."]],
           [["Khí nóng ẩm hút ngược vào dàn", "Hot moist air recirculating"],
            ["Dàn đặt trong hốc, sát tường hoặc dàn khác; bầu ướt đo ở cửa gió vào cao hơn ngoài trời.", "Unit in a well, near walls or other units; wet bulb at the air inlet higher than ambient."],
            ["Nối cao miệng thổi (chụp/ống gió) ngang tường; giãn khoảng cách theo hướng dẫn bố trí của hãng.", "Raise the discharge with a hood/duct to wall height; respect the maker's layout clearances."]],
           [["Cáu cặn trên ống trao đổi nhiệt", "Scale on the coil"],
            ["Ống có lớp vôi trắng; xả đáy thiếu hoặc van xả đóng bớt; độ dẫn điện nước bể vượt giới hạn.", "White deposit on tubes; bleed too low or valve throttled; sump conductivity above limit."],
-           ["Mở đủ xả đáy, có đơn vị xử lý nước theo dõi hằng tháng; chỉ dùng hoá chất tẩy hãng cho phép.", "Restore full bleed, monthly water treatment control; use only cleaning chemicals approved by the maker."]],
+           ["Mở đủ xả đáy, có đơn vị xử lý nước theo dõi hằng tháng; chỉ dùng hóa chất tẩy hãng cho phép.", "Restore full bleed, monthly water treatment control; use only cleaning chemicals approved by the maker."]],
           [["Nước phun không phủ đều", "Poor water coverage"],
            ["Béc phun tắc hoặc lỏng; có mảng ống khô; lưới lọc hút bơm bẩn; dòng bơm thấp.", "Nozzles blocked or loose; dry patches on the coil; pump suction strainer dirty; low pump current."],
            ["Vệ sinh béc, lưới lọc; kiểm tra chiều quay bơm và dòng điện.", "Clean nozzles and strainer; check pump rotation and current."]],
@@ -127,9 +127,9 @@ const HB_CARDS = [
           [["Độ kiềm tổng (ppm CaCO₃)", "Total alkalinity (ppm CaCO₃)"], "750"],
           [["Độ cứng canxi (ppm CaCO₃)", "Calcium hardness (ppm CaCO₃)"], "500"],
           [["Clorua (ppm Cl⁻)", "Chlorides (ppm Cl⁻)"], ["100 (tương đương 250 ppm NaCl)", "100 (= 250 ppm as NaCl)"]],
-          [["Silica hoà tan (ppm SiO₂)", "Soluble silica (ppm SiO₂)"], "150"],
+          [["Silica hòa tan (ppm SiO₂)", "Soluble silica (ppm SiO₂)"], "150"],
           [["Sunfat (ppm SO₄)", "Sulphates (ppm SO₄)"], "250"],
-          [["Tổng chất rắn hoà tan TDS (ppm)", "Total dissolved solids (ppm)"], "1500"],
+          [["Tổng chất rắn hòa tan TDS (ppm)", "Total dissolved solids (ppm)"], "1500"],
           [["Độ dẫn điện (µS/cm)", "Conductivity (µS/cm)"], "3000"],
         ],
         note: ["Giới hạn theo ECOSS (dàn inox). Mức pH cho dàn mạ kẽm theo Evapco. Hãng khác có thể khác — xem tài liệu của dàn đang dùng.",
@@ -140,10 +140,10 @@ const HB_CARDS = [
       { type: "alert", tone: "info", text: ["Ví dụ ECOSS: silica giới hạn ở 3,1 chu kỳ; bay hơi 2,55 m³/h. Tài liệu tính xả đáy = 2,55 / 3,1 = 0,82 m³/h, nhưng công thức cân bằng muối đúng là 2,55 / (3,1 − 1) ≈ 1,23 m³/h. App dùng công thức đúng nên ra số lớn hơn.",
                                             "ECOSS example: silica limits to 3.1 cycles; evaporation 2.55 m³/h. The document gives bleed = 2.55 / 3.1 = 0.82 m³/h, but the salt balance gives 2.55 / (3.1 − 1) ≈ 1.23 m³/h. The app uses the correct formula, so it shows the larger value."] },
       { type: "list", items: [
-        ["Thuê đơn vị xử lý nước lập chương trình riêng theo nguồn nước và vật liệu dàn; kiểm tra chỉ tiêu và liều hoá chất hằng tháng.", "Have a water treatment company design a programme for the water source and unit materials; check parameters and dosing monthly."],
-        ["Hoá chất phải hợp với inox và nhôm của dàn: ECOSS yêu cầu không chứa hợp chất gốc clo, brom, iot.", "Chemicals must suit the unit's stainless steel and aluminium: ECOSS requires them free of chlorine, bromine and iodine compounds."],
-        ["Châm hoá chất liên tục theo định lượng; không đổ theo mẻ vì không kiểm soát được nồng độ. Nếu dùng axit phải định lượng chính xác.", "Dose chemicals continuously; batch feeding gives poor control. Acid, if used, must be accurately metered."],
-        ["Dàn mạ kẽm: thụ động hoá khi chạy thử để tránh \"rỉ trắng\"; pH ≥ 8,3 phải thụ động hoá định kỳ; pH < 6,0 dù ngắn cũng làm mất lớp kẽm.", "Galvanised units: passivate at start-up against white rust; pH ≥ 8.3 needs periodic passivation; pH < 6.0 even briefly strips the zinc."],
+        ["Thuê đơn vị xử lý nước lập chương trình riêng theo nguồn nước và vật liệu dàn; kiểm tra chỉ tiêu và liều hóa chất hằng tháng.", "Have a water treatment company design a programme for the water source and unit materials; check parameters and dosing monthly."],
+        ["Hóa chất phải hợp với inox và nhôm của dàn: ECOSS yêu cầu không chứa hợp chất gốc clo, brom, iot.", "Chemicals must suit the unit's stainless steel and aluminium: ECOSS requires them free of chlorine, bromine and iodine compounds."],
+        ["Châm hóa chất liên tục theo định lượng; không đổ theo mẻ vì không kiểm soát được nồng độ. Nếu dùng axit phải định lượng chính xác.", "Dose chemicals continuously; batch feeding gives poor control. Acid, if used, must be accurately metered."],
+        ["Dàn mạ kẽm: thụ động hóa khi chạy thử để tránh \"rỉ trắng\"; pH ≥ 8,3 phải thụ động hóa định kỳ; pH < 6,0 dù ngắn cũng làm mất lớp kẽm.", "Galvanised units: passivate at start-up against white rust; pH ≥ 8.3 needs periodic passivation; pH < 6.0 even briefly strips the zinc."],
         ["Kiểm soát vi sinh (rêu, nấm, Legionella) bằng chất diệt khuẩn và vệ sinh cơ học; giữ tấm chắn bụi nước còn tốt.", "Control biology (algae, slime, Legionella) with biocides and mechanical cleaning; keep drift eliminators in good condition."],
         ["Áp lực nước cấp vào phao khoảng 1,4 – 3,4 bar (20 – 50 psig).", "Make-up water pressure at the float valve about 1.4 – 3.4 bar (20 – 50 psig)."],
       ] },
@@ -165,7 +165,7 @@ const HB_CARDS = [
           ["Lưới lọc hút bơm sạch, không vật lạ — tránh tắc béc, hỏng bơm", "Pump suction strainer clean, no debris — avoids blocked nozzles and pump damage"],
           ["Tấm che cửa gió vào (louver) lắp đủ — tránh văng nước, nắng chiếu tạo rêu", "Air inlet louvers all fitted — prevents splash-out and algae from sunlight"],
           ["Vỏ dàn không rò nước; inox được che chắn khi hàn/cắt ống thép gần đó — mạt sắt gây rỉ bề mặt", "No casing leaks; stainless protected from steel particles during nearby welding/cutting — iron dust causes surface rust"],
-          ["Lấy mẫu nước cấp gửi phân tích; có đơn vị xử lý nước và biết thành phần hoá chất dùng", "Make-up water sampled for lab analysis; water treatment company appointed and chemicals known"],
+          ["Lấy mẫu nước cấp gửi phân tích; có đơn vị xử lý nước và biết thành phần hóa chất dùng", "Make-up water sampled for lab analysis; water treatment company appointed and chemicals known"],
         ] },
         { title: ["Phần quạt – phân phối nước (module trên)", "Fan and distribution (upper module)"], items: [
           ["Tủ điều khiển, chương trình điều khiển quạt đấu nối đúng", "Controller and fan control programme wired correctly"],
@@ -203,7 +203,7 @@ const HB_CARDS = [
       { type: "table",
         head: [["Khi chọn máy nén cho hệ lượng nạp thấp", "Compressor choices in a low-charge plant"], ["Ghi chú", "Note"]],
         rows: [
-          [["Giải nhiệt dầu", "Oil cooling"], ["Chọn giải nhiệt bằng nước/glycol hoặc phun dịch thay cho thermosiphon (MYCOM có cả 3 tuỳ chọn). Két dầu bằng nước còn thu hồi được nhiệt — xem thẻ trao đổi nhiệt tấm.", "Use water/glycol or liquid injection rather than thermosiphon (MYCOM offers all three). A water oil cooler also allows heat recovery — see the plate heat exchanger card."]],
+          [["Giải nhiệt dầu", "Oil cooling"], ["Chọn giải nhiệt bằng nước/glycol hoặc phun dịch thay cho thermosiphon (MYCOM có cả 3 tùy chọn). Két dầu bằng nước còn thu hồi được nhiệt — xem thẻ trao đổi nhiệt tấm.", "Use water/glycol or liquid injection rather than thermosiphon (MYCOM offers all three). A water oil cooler also allows heat recovery — see the plate heat exchanger card."]],
           [["Phòng máy", "Engine room"], ["Hệ RDC vẫn giữ phòng máy trung tâm (nhỏ hơn); bảo trì máy nén tại phòng máy, không phải trên mái; dễ dự phòng khi hỏng một máy.", "RDC keeps a (smaller) central engine room; compressors are serviced there, not on the roof; easy back-up if one unit fails."]],
           [["Ví dụ năng lượng trong tài liệu", "Energy example in the source"], ["Kho NH3 DX 2 cấp, máy piston có biến tần: 43 kWh/m³·năm; kho NH3 ngập dịch 1 cấp, máy trục vít: 106 kWh/m³·năm. Hai hệ khác nhau cả kiểu máy nén lẫn số cấp nén, nên chỉ để tham khảo.", "NH3 DX two-stage store with VFD reciprocating compressors: 43 kWh/m³·year; NH3 flooded single-stage store with screws: 106 kWh/m³·year. The plants differ in compressor type and staging too, so treat as indicative only."]],
         ] },
@@ -234,7 +234,7 @@ const HB_CARDS = [
       { type: "table",
         head: [["Ứng dụng MYCOM (ngưng 35 °C)", "MYCOM duty (35 °C condensing)"], ["Nhiệt độ bay hơi", "Evap. temp."], ["Nhiệt dầu / công suất trục", "Oil heat / shaft power"], ["Nhiệt dầu / nhiệt thải", "Oil heat / heat rejection"]],
         rows: [
-          [["1 cấp, cổng L (điều hoà, chế biến)", "Single-stage, L port (process, A/C)"], "−8 … +2 °C", "28 – 48 %", "4 – 9 %"],
+          [["1 cấp, cổng L (điều hòa, chế biến)", "Single-stage, L port (process, A/C)"], "−8 … +2 °C", "28 – 48 %", "4 – 9 %"],
           [["1 cấp, cổng M (kho lạnh)", "Single-stage, M port (cold store)"], "−30 … −25 °C", "54 – 68 %", "15 – 23 %"],
           [["1 cấp, cổng H", "Single-stage, H port"], "−35 … −31 °C", "60 – 71 %", "18 – 25 %"],
           [["2 cấp (LSC)", "Two-stage (LSC)"], "−47 … −25 °C", "55 – 76 %", "16 – 32 %"],
@@ -302,11 +302,11 @@ const HB_COC = {
   m3hPerKw: 0.0015,
   params: [
     { k: "cl",   name: ["Clorua", "Chlorides"],                 unit: "mg/L Cl⁻",   limit: 100,  example: 17 },
-    { k: "si",   name: ["Silica hoà tan", "Soluble silica"],    unit: "mg/L SiO₂",  limit: 150,  example: 48.8 },
+    { k: "si",   name: ["Silica hòa tan", "Soluble silica"],    unit: "mg/L SiO₂",  limit: 150,  example: 48.8 },
     { k: "ca",   name: ["Độ cứng canxi", "Calcium hardness"],   unit: "mg/L CaCO₃", limit: 500,  example: 20 },
     { k: "alk",  name: ["Độ kiềm tổng", "Total alkalinity"],    unit: "mg/L CaCO₃", limit: 750,  example: 19.6 },
     { k: "so4",  name: ["Sunfat", "Sulphates"],                 unit: "mg/L SO₄",   limit: 250,  example: null },
-    { k: "tds",  name: ["Tổng chất rắn hoà tan", "TDS"],        unit: "mg/L",       limit: 1500, example: 262 },
+    { k: "tds",  name: ["Tổng chất rắn hòa tan", "TDS"],        unit: "mg/L",       limit: 1500, example: 262 },
     { k: "cond", name: ["Độ dẫn điện", "Conductivity"],         unit: "µS/cm",      limit: 3000, example: 104.3 },
   ],
 };

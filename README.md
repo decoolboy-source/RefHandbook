@@ -16,7 +16,7 @@ sau lần mở đầu tiên, song ngữ Việt/Anh. Nội dung tóm tắt từ t
 | Trao đổi nhiệt | `sys-phe` Trao đổi nhiệt tấm quanh máy nén |
 
 Máy tính nhiệt thải đọc được giỏ chọn của MYCOMselect, BITZERselect, GEAselect, COPELANDselect,
-PANASONICselect (cùng origin, khoá `<APP>:cart` trong localStorage) — chỉ đọc, không ghi.
+PANASONICselect (cùng origin, khóa `<APP>:cart` trong localStorage) — chỉ đọc, không ghi.
 
 ## Phân chia nội dung với các app hãng
 
@@ -55,8 +55,8 @@ rồi vào http://localhost:8080/RefHandbook/.
 
 Repo GitHub `decoolboy-source/RefHandbook`, GitHub Pages từ nhánh `main` (thư mục gốc).
 
-- Service worker đăng ký tương đối, cache tên `RefHandbook-v<số>`; chỉ xoá cache có tiền tố này.
-- Khoá localStorage có tiền tố `RefHandbook:` (`lang`, `hbThr`, `hbCoc`, `hbChecks`).
+- Service worker đăng ký tương đối, cache tên `RefHandbook-v<số>`; chỉ xóa cache có tiền tố này.
+- Khóa localStorage có tiền tố `RefHandbook:` (`lang`, `hbThr`, `hbCoc`, `hbChecks`).
 - Cập nhật bản mới: tăng `CACHE_NAME` trong `sw.js` và `BUILD_VERSION` trong `app.js`, push lên `main`.
 
 ## Lịch sử phiên bản
